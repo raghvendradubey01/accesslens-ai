@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Accessibility, ArrowLeftRight, AudioLines, Check, ChevronRight, CircleHelp, Clipboard, FileImage, Languages, LoaderCircle, Mic, Pause, Play, ScanText, Sparkles, Upload, Volume2, VolumeX } from 'lucide-react';
+import { Accessibility, ArrowLeftRight, AudioLines, Check, ChevronRight, CircleHelp, Clipboard, FileImage, Languages, LoaderCircle, Pause, Play, ScanText, Sparkles, Upload, Volume2, VolumeX } from 'lucide-react';
 import { createWorker } from 'tesseract.js';
 
 type Status = 'idle' | 'reading' | 'done' | 'error';
